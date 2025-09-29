@@ -1,0 +1,5 @@
+body{font-family:Arial;padding:40px;background:#f3f3f3}
+.quiz{max-width:700px;margin:0 auto;background:#fff;padding:18px;border-radius:8px}
+button{padding:8px 12px;margin-top:12px}
+.choice{display:block;padding:10px;border:1px solid #ddd;border-radius:6px;margin:6px 0;cursor:pointer}
+.choice.active{background:#2b7cff;color:#fff}
